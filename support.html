@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支援｜SA Vault</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<h1>支援與常見問題</h1>
+<p class="muted">SA Vault · <a href="index.html">首頁</a> · <a href="privacy.html">隱私權政策</a></p>
+
+<div class="card">
+<h2>回報問題或建議</h2>
+<p>請到 <a href="https://github.com/wenhann/sa-vault-support/issues">GitHub Issues</a> 開一則新的問題，附上 iPhone 型號、iOS 版本與 App 版本（設定頁最下方）。<strong>請勿附上任何私密照片或密碼。</strong></p>
+</div>
+
+<h2>密碼</h2>
+<h3>忘記主密碼怎麼辦？</h3>
+<p>SA Vault 沒有帳號，也沒有伺服器，我們無法替你重設密碼或取回內容。更改密碼也需要先輸入目前的密碼。請務必牢記主密碼，並定期建立加密備份。</p>
+<h3>輸錯密碼後要等待？</h3>
+<p>連續輸錯 5 次起會暫停一段時間，次數愈多等待愈久，以防被猜測。每次輸錯都會記在「設定 → 入侵紀錄」。</p>
+<h3>偽裝密碼是什麼？</h3>
+<p>在「設定 → 偽裝密碼」設定另一組密碼。用它解鎖時會進入一個獨立的空間，看不到主空間的任何相簿。Face ID 一律開啟主空間。</p>
+
+<h2>備份與換手機</h2>
+<h3>iCloud 或電腦備份會包含相簿嗎？</h3>
+<p>不會。為了安全，加密金鑰只存在這支 iPhone 的鑰匙圈，金庫檔案也不放進裝置備份。要保存或搬移內容，請使用 App 內的加密備份。</p>
+<h3>怎麼把內容搬到新手機？</h3>
+<ol>
+  <li>舊手機：「設定 → 備份 → 建立加密備份…」，設定一組備份密碼，把 .sabackup 存到「檔案」（例如 iCloud 雲碟）或用 AirDrop 傳出。也可以只勾選部分集合／相簿。</li>
+  <li>新手機：安裝 SA Vault 並設定密碼，到「設定 → 備份 → 從備份還原…」選那個檔案，輸入備份密碼，勾選要還原的內容。</li>
+</ol>
+<h3>加密金鑰匯出是做什麼的？</h3>
+<p>「設定 → 備份 → 匯出加密金鑰…」把金鑰以你設定的密語加密存成 .sakey 檔。萬一金鑰遺失、檔案還在，可以用「匯入金鑰救回檔案…」把它們找回來。請把 .sakey 與密語分開保存。</p>
+<h3>刪除 App 會怎樣？</h3>
+<p>刪除 App 會一起刪除所有加密內容，無法復原。刪除前請先建立加密備份。</p>
+
+<h2>加入與帶出</h2>
+<h3>加入後能刪除照片圖庫裡的原始項目嗎？</h3>
+<p>可以。允許 SA Vault 存取照片圖庫時，加入完成後會詢問是否刪除原始項目（刪除的項目會先進入「照片」App 的「最近刪除」）。</p>
+<h3>從其他 App 分享進來</h3>
+<p>在「照片」或其他 App 按「分享」→「加入 SA Vault」。下次打開 SA Vault 時首頁會出現收件匣，可以分批放進不同相簿。</p>
+<h3>分享出去會帶位置嗎？</h3>
+<p>預設分享時會移除照片的位置資訊，可在設定中更改。</p>
+
+<h2>其他</h2>
+<h3>更換 App 圖示</h3>
+<p>「設定 → App 圖示」可換成計算機或便條的樣式。</p>
+<h3>有些項目不見了？</h3>
+<p>先看「最近刪除」（保留 30 天）。若「設定 → 儲存空間」顯示有不在相簿中的檔案，可以用「救回遺失的項目…」把它們放進「已復原」相簿。</p>
+
+<hr>
+<h2>Support (English)</h2>
+<p>Report problems or ideas on <a href="https://github.com/wenhann/sa-vault-support/issues">GitHub Issues</a> (please never attach private photos or passcodes). SA Vault has no account or server, so a forgotten passcode cannot be reset by us. The encryption key never leaves your iPhone and the vault is not part of iCloud or computer backups — use Settings → 備份 (Backup) to make an encrypted .sabackup file, and restore it on your new phone. Deleting the app deletes its encrypted content.</p>
+</main></body>
+</html>
